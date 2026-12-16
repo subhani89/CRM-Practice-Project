@@ -1,4 +1,4 @@
-define("UsrYachts_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_ARGS*/()/**SCHEMA_ARGS*/ {
+define("UsrYachts_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DEPS*/, function/**SCHEMA_ARGS*/(sdk)/**SCHEMA_ARGS*/ {
 	return {
 		viewConfigDiff: /**SCHEMA_VIEW_CONFIG_DIFF*/[
 			{
@@ -428,9 +428,9 @@ define("UsrYachts_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHE
 						},
 						"validators": {
 							"MySuperValidator": {
-								"type": "usr.DGValidator",
+								"type": "usr.YTValidator",
 								"params": {
-									"minValue": 10,
+									"sysSettingCode": "UsrYachtMinLength",
 									"message": "#ResourceString(LengthCannotBeLess)#"
 								}
 							}
@@ -442,9 +442,9 @@ define("UsrYachts_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHE
 						},
 						"validators": {
 							"MySuperValidator": {
-								"type": "usr.DGValidator",
+								"type": "usr.YTValidator",
 								"params": {
-									"minValue": 500,
+									"sysSettingCode": "UrsYachtMinPrice",
 									"message": "#ResourceString(PriceCannotBeLess)#"
 								}
 							}
@@ -633,18 +633,19 @@ define("UsrYachts_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHE
 		validators: /**SCHEMA_VALIDATORS*/{
 			/* The validator type must contain a vendor prefix.
 			Format the validator type in PascalCase. */
-			"usr.DGValidator": {
+			"usr.YTValidator": {
 				validator: function (config) {
-					return function (control) {
+					return async function (control) {
+						const sysSettingsService = new sdk.SysSettingsService();
+						const minValue = (await sysSettingsService.getByCode(config.sysSettingCode)).value;
 						let value = control.value;
-						let minValue = config.minValue;
 						let valueIsCorrect = value >= minValue;
 						var result;
 						if (valueIsCorrect) {
 							result = null;
 						} else {
 							result = {
-								"usr.DGValidator": {
+								"usr.YTValidator": {
 									message: config.message
 								}
 							};
@@ -654,13 +655,13 @@ define("UsrYachts_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHE
 				},
 				params: [
 					{
-						name: "minValue"
+						name: "sysSettingCode"
 					},
 					{
 						name: "message"
 					}
 				],
-				async: false
+				async: true
 			}
 		}/**SCHEMA_VALIDATORS*/
 	};
