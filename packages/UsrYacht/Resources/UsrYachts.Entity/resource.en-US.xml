@@ -15,6 +15,7 @@
 			<Item Name="Columns.UsrPricePerDay.Caption" Value="Price Per day in USD" />
 			<Item Name="Columns.UsrStaus.Caption" Value="Sataus" />
 			<Item Name="Columns.UsrTachtNumber.Caption" Value="Yacht Number" />
+			<Item Name="Columns.UsrTicketPrice.Caption" Value="Ticket Price" />
 		</Items>
 	</Group>
 </Resources>

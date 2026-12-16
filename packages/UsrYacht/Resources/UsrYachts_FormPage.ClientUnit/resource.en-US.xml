@@ -4,9 +4,10 @@
 		<Items>
 			<Item Name="Caption" Value="Yachts form page" />
 			<Item Name="LocalizableStrings.Categories_label.Value" Value="Categories" />
+			<Item Name="LocalizableStrings.PushMeButton_caption.Value" Value="Push me" />
 			<Item Name="LocalizableStrings.addRecord_dwpd6sl_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_iok1x6w_caption.Value" Value="Add new" />
-			<Item Name="LocalizableStrings.addRecord_ne1l6j6_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_o4v9bn3_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_yqkf6r7_caption.Value" Value="Add new" />
 		</Items>
 	</Group>
