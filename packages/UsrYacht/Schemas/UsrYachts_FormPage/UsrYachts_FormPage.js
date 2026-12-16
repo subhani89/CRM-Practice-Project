@@ -48,7 +48,7 @@ define("UsrYachts_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHE
 					"size": "large",
 					"iconPosition": "left-icon",
 					"clicked": {
-						"request": "crt.CancelRecordChangesRequest"
+						"request": "usr.PushButtonRequest"
 					},
 					"clickMode": "default",
 					"icon": "copilot-rewrite-friendly-icon"
@@ -581,7 +581,36 @@ define("UsrYachts_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHE
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,
-		handlers: /**SCHEMA_HANDLERS*/[]/**SCHEMA_HANDLERS*/,
+		handlers: /**SCHEMA_HANDLERS*/[
+			{
+				request: "usr.PushButtonRequest",
+				/* Implementation of the custom query handler. */
+				handler: async (request, next) => {
+					console.log("Button works...");
+					Terrasoft.showInformation("My button was pressed.");
+					var price = await request.$context.PDS_UsrPricePerDay_ibyrbo3;
+					console.log("Price = " + price);
+					request.$context.PDS_UsrComment_rkhj6fi = "comment from JS code!";
+					/* Call the next handler if it exists and return its result. */
+					return next?.handle(request);
+				}
+			},
+			{
+				request: "crt.HandleViewModelAttributeChangeRequest",
+				/* The custom implementation of the system query handler. */
+				handler: async (request, next) => {
+					if (request.attributeName === 'PDS_UsrPricePerDay_ibyrbo3' ||
+						request.attributeName === 'PDS_UsrPassengerCount_ua6m806') {
+						let price = await request.$context.PDS_UsrPricePerDay_ibyrbo3;
+						let passengers = await request.$context.PDS_UsrPassengerCount_ua6m806;
+						let ticket_price = passengers ? price / passengers : 0;
+						request.$context.PDS_UsrTicketPrice_ddzpzvm = ticket_price;
+					}
+					/* Call the next handler if it exists and return its result. */
+					return next?.handle(request);
+				}
+			}
+		]/**SCHEMA_HANDLERS*/,
 		converters: /**SCHEMA_CONVERTERS*/{}/**SCHEMA_CONVERTERS*/,
 		validators: /**SCHEMA_VALIDATORS*/{}/**SCHEMA_VALIDATORS*/
 	};
