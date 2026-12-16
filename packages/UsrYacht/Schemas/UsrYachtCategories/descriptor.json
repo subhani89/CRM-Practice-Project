@@ -8,6 +8,7 @@
       "Name": "BaseLookup"
     },
     "ManagerName": "EntitySchemaManager",
-    "Caption": "Yachts Categories"
+    "Caption": "Yachts Categories",
+    "DependsOn": []
   }
 }
