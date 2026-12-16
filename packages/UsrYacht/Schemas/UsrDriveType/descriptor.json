@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "2c7b1091-9a6c-41cc-9886-792a0111c34d",
+    "Name": "UsrDriveType",
+    "ModifiedOnUtc": "\/Date(1797410479000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Drive Type"
+  }
+}
