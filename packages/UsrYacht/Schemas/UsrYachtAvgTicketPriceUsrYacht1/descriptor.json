@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "768ee5c1-5455-4bd9-b4f9-dfaf84a9244e",
+    "Name": "UsrYachtAvgTicketPriceUsrYacht1",
+    "ModifiedOnUtc": "\/Date(1797491427000)\/",
+    "Parent": {
+      "UId": "f2b6849e-5896-48cd-9c50-655df8ee250c",
+      "Name": "UsrYachtAvgTicketPrice"
+    },
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Yacht average ticket price"
+  }
+}
