@@ -153,7 +153,7 @@
   "E12": {
     "FB1": 4,
     "FB4": "Y-",
-    "FB5": 4
+    "FB5": 3
   }
 }
 + MetaData.Schema.D2 {
@@ -163,6 +163,15 @@
   "A4": "8d7cf99f-a599-48d7-b221-3e12096b4db3",
   "A5": "33636a3e-e485-40ac-a1f7-b9f7fab8c519",
   "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+}
++ MetaData.Schema.D2 {
+  "UId": "390700af-30d4-1b77-7bd7-e643e5be1ccb",
+  "A2": "UsrEmail",
+  "A3": "8d7cf99f-a599-48d7-b221-3e12096b4db3",
+  "A4": "8d7cf99f-a599-48d7-b221-3e12096b4db3",
+  "A5": "33636a3e-e485-40ac-a1f7-b9f7fab8c519",
+  "S2": "66cba64c-daf1-4f36-b8ea-73c0d695d90c",
+  "E25": true
 }
 ~ MetaData.Schema.D2 [
   "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
@@ -183,7 +192,8 @@
   "27c7c2fc-0e8d-c7f6-b5cf-75b9380cbd0d",
   "12188e82-b5e8-5641-f092-f3a38f60bd7e",
   "164272bf-dee1-7f95-6e89-08378fae7b6e",
-  "c6929362-8cf7-aef6-080f-fef1bb6fd29b"
+  "c6929362-8cf7-aef6-080f-fef1bb6fd29b",
+  "390700af-30d4-1b77-7bd7-e643e5be1ccb"
 ]
 = MetaData.Schema.D20.A2 "UsrYachtsEvents"
 + MetaData.Schema.D20.FA1 false

@@ -7,6 +7,7 @@
 			<Item Name="Columns.UsrComment.Caption" Value="Comment" />
 			<Item Name="Columns.UsrCrewCount.Caption" Value="Crew Count" />
 			<Item Name="Columns.UsrDriveType.Caption" Value="Drive Type" />
+			<Item Name="Columns.UsrEmail.Caption" Value="Email" />
 			<Item Name="Columns.UsrImage.Caption" Value="Image" />
 			<Item Name="Columns.UsrLength.Caption" Value="Length" />
 			<Item Name="Columns.UsrManager.Caption" Value="Manager" />

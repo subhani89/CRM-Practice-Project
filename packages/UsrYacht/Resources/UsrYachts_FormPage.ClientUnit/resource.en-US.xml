@@ -3,14 +3,17 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="Yachts form page" />
+			<Item Name="LocalizableStrings.Button_Actions_caption.Value" Value="Actions" />
+			<Item Name="LocalizableStrings.CaptainEmail_label.Value" Value="Cap's Email" />
 			<Item Name="LocalizableStrings.Categories_label.Value" Value="Categories" />
+			<Item Name="LocalizableStrings.LengthCannotBeLess.Value" Value="This yacht is too short" />
+			<Item Name="LocalizableStrings.MenuItem_30ve0c2_caption.Value" Value="Avaerage Yacht Ticket price" />
+			<Item Name="LocalizableStrings.PriceCannotBeLess.Value" Value="Price is too low" />
 			<Item Name="LocalizableStrings.PushMeButton_caption.Value" Value="Push me" />
 			<Item Name="LocalizableStrings.addRecord_dwpd6sl_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_iok1x6w_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_o4v9bn3_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_yqkf6r7_caption.Value" Value="Add new" />
-			<Item Name="LocalizableStrings.LengthCannotBeLess.Value" Value="This yacht is too short" />
-			<Item Name="LocalizableStrings.PriceCannotBeLess.Value" Value="Price is too low" />
 		</Items>
 	</Group>
 </Resources>
